@@ -10,7 +10,7 @@ I'm open to remote senior and staff engineering roles and independent projects w
 
 [![Particle Studio animation editor and Dart export](https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/editor.gif)](https://thize.github.io/particle_studio/)
 
-I turned a particle system from Magic Sort into a Flutter package with a visual editor. Try dragging the coin counter mid-flight, change the trail coverage and export the result as Dart.
+I turned a particle system from Magic Sort into a Flutter package with a visual editor. Compare coin trails at 0% and 100%, then open the editor and export Dart code.
 
 [Live demo](https://thize.github.io/particle_studio/) · [Package](https://pub.dev/packages/particle_studio) · [Engineering case study](https://github.com/thize/particle_studio/blob/main/doc/case-study.md) · [30-second video](https://thize.github.io/particle_studio/showcase.mp4)
 
