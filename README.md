@@ -1,45 +1,32 @@
-Hey! I'm Giovani👋
+# Giovani Lobato
 
-Flutter Mobile Developer focused on building scalable mobile apps and games used by millions of users worldwide.
+I'm a Flutter engineer based in Salvador, Brazil. I've built and operated mobile apps and games with more than 12 million combined downloads. I work on rendering, offline synchronization and the tools teams use to ship Android and iOS releases.
 
-I turn ideas into high-performance mobile products — from architecture and clean code to monetization systems, live operations, and global publishing.
+I'm open to remote senior and staff engineering roles and independent projects worldwide. [Email me](mailto:gigiolobato@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/giovani-lobato/).
 
-Currently building and scaling mobile products with Flutter + Firebase 🚀
+## Featured open source
 
-<img src="assets/line.svg" width="100%" height="1px"/>
+### [Particle Studio](https://github.com/thize/particle_studio)
 
-### **About me**
+[![Particle Studio animation editor and Dart export](https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/editor.gif)](https://thize.github.io/particle_studio/)
 
-- 📱 5+ years building mobile apps & games
-- 🌍 Products reaching **12M+ downloads worldwide**
-- 🏆 Google Play Indie Games Accelerator 2024 — Winner
-- 🏆 Google Play Indie Games Fund 2023 — Winner
-- 🏆 Google Play Best of 2021 — Nominee
-- 📍 Brazil — Open to Remote (USD / EUR)
+I turned a particle system from Magic Sort into a Flutter package with a visual editor. Try dragging the coin counter mid-flight, change the trail coverage and export the result as Dart.
 
----
+[Live demo](https://thize.github.io/particle_studio/) · [Package](https://pub.dev/packages/particle_studio) · [Engineering case study](https://github.com/thize/particle_studio/blob/main/doc/case-study.md) · [30-second video](https://thize.github.io/particle_studio/showcase.mp4)
 
-### **What I Actually Do**
+## What I work on
 
-- Architect scalable Flutter applications (Clean Architecture, MVVM)
-- Build high-performance UI & complex animations
-- Optimize memory usage, reduce ANRs, improve rendering efficiency
-- Design monetization systems (Ads, bidding, eCPM optimization)
-- Implement Live Ops systems (events, leaderboards, ranking systems)
-- Work with full Firebase ecosystem
-- Set up CI/CD pipelines for mobile products
+- Flutter architecture, native integrations in Swift and Kotlin, and real-time data sync with Firestore
+- Frame timing, memory profiling and Android ANR investigation
+- Live events, monetization, analytics and mobile release automation
 
-<img src="assets/line.svg" width="100%" height="1px"/>
+## Selected products
 
-## 🚀 Featured Products
+### Magic Sort
 
-### 🧩 Magic Sort — Hybrid Casual Game
-<a href="https://appmagic.rocks/google-play/magic-sort/com.blu.wsp" target="_blank">🔗 View on AppMagic</a> · 🏆 <a href="https://android-developers.googleblog.com/2024/03/meet-class-of-2024-for-google-play-indie-games-accelerator.html" target="_blank">Google Play Indie Games Accelerator 2024 Winner</a>
+I built gameplay and live event systems in Flutter and optimized rendering for low-end Android devices. The game reached **1M+ downloads** across mobile platforms. It used an earlier version of the engine behind Particle Studio.
 
-- **480K+ downloads** in first months
-- Flutter + Firebase
-- High-performance UI systems
-- Monetization & Live Events architecture
+[App Store](https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917) · [Google Play](https://play.google.com/store/apps/details?id=com.blu.wsp) · [2024 Indie Games Accelerator cohort](https://android-developers.googleblog.com/2024/03/meet-class-of-2024-for-google-play-indie-games-accelerator.html)
 
 ---
 
@@ -114,5 +101,3 @@ ASO • Monetization • Ads Optimization • CI/CD (GitHub Actions, Codemagic)
 - 💼 <a href="https://www.linkedin.com/in/giovani-lobato/" target="_blank">LinkedIn</a>
 - 📧 <a href="mailto:gigiolobato@gmail.com">gigiolobato@gmail.com</a>
 - 🐙 <a href="https://github.com/thize" target="_blank">GitHub</a>
-
-> Building mobile products that scale. Always learning. Always optimizing.
