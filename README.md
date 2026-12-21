@@ -61,13 +61,6 @@ I built gameplay and live event systems in Flutter and optimized rendering for l
 
 - Product direction & monetization strategy
 
----
-
-### 🔵 Drop & Merge — Casual Puzzle Game
-<a href="https://appmagic.rocks/iphone/drop-and-merge/1559407907" target="_blank">🔗 View on AppMagic</a>
-
-- Flutter
-
 <img src="assets/line.svg" width="100%" height="1px"/>
 
 <h3><b>💻 Core Technologies</b></h3>
