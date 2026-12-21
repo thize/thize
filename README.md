@@ -54,13 +54,6 @@ I built gameplay and live event systems in Flutter and optimized rendering for l
 - Full ads & monetization system
 - Scalable ranking systems
 
----
-
-### 👽 Farm vs Aliens — Tower Defense
-<a href="https://play.google.com/store/apps/details?gl=US&hl=en-US&id=com.blu.farmvsaliens" target="_blank">🔗 View on Google Play</a> · 🏆 <a href="https://blog.google/products-and-platforms/platforms/google-play/10-studios-selected-for-google-plays-2023-indie-games-fund/" target="_blank">Google Play Indie Games Fund 2023 Winner</a>
-
-- Product direction & monetization strategy
-
 <img src="assets/line.svg" width="100%" height="1px"/>
 
 <h3><b>💻 Core Technologies</b></h3>
