@@ -1,6 +1,6 @@
 # Giovani Lobato
 
-I'm a Flutter engineer based in Salvador, Brazil. I've built and operated mobile apps and games with more than 12 million combined downloads. I work on rendering, offline synchronization and the tools teams use to ship Android and iOS releases.
+I'm a Flutter engineer based in Brazil. I've built and operated mobile apps and games with more than 12 million combined downloads. I work on rendering, offline synchronization and the tools teams use to ship Android and iOS releases.
 
 I'm open to remote senior and staff engineering roles and independent projects worldwide. [Email me](mailto:gigiolobato@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/giovani-lobato/).
 
