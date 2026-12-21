@@ -22,37 +22,66 @@ I turned a particle system from Magic Sort into a Flutter package with a visual 
 
 ## Selected products
 
-### Magic Sort
-
-I built gameplay and live event systems in Flutter and optimized rendering for low-end Android devices. The game reached **1M+ downloads** across mobile platforms. It used an earlier version of the engine behind Particle Studio.
-
-[App Store](https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917) · [Google Play](https://play.google.com/store/apps/details?id=com.blu.wsp) · [2024 Indie Games Accelerator cohort](https://android-developers.googleblog.com/2024/03/meet-class-of-2024-for-google-play-indie-games-accelerator.html)
-
----
-
-### 🐰 Rabit — Gamified Habit Tracker
-<a href="https://appmagic.rocks/google-play/rabit/com.blu.rabito" target="_blank">🔗 View on AppMagic</a> · 🏆 <a href="https://blog.google/products-and-platforms/platforms/google-play/google-plays-best-of-2021/" target="_blank">Google Play Best of 2021 Nominee</a>
-
-- **5M+ downloads**
-- Cloud sync, notifications, analytics
-- Full Firebase integration
-
----
-
-### 🐹 Capy: Self-Care Pet — Virtual Pet App
-<a href="https://appmagic.rocks/iphone/capy-self-care-pet/6739744609" target="_blank">🔗 View on AppMagic</a>
-
-- Flutter
-
----
-
-### 🧃 Cups — Casual Puzzle Game
-<a href="https://appmagic.rocks/ipad/cups/1541421297" target="_blank">🔗 View on AppMagic</a>
-
-- **4.5M+ downloads**
-- Strong traction in US market
-- Full ads & monetization system
-- Scalable ranking systems
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917" target="_blank">
+        <img src="assets/products/magic-sort.webp" width="100%" alt="Magic Sort" />
+      </a>
+      <h3>Magic Sort</h3>
+      <p>I built gameplay and live event systems in Flutter and optimized rendering for low-end Android devices. The game reached <strong>1M+ downloads</strong> across mobile platforms. It used an earlier version of the engine behind Particle Studio.</p>
+      <p>
+        <a href="https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917" target="_blank">App Store</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.blu.wsp" target="_blank">Google Play</a> ·
+        <a href="https://android-developers.googleblog.com/2024/03/meet-class-of-2024-for-google-play-indie-games-accelerator.html" target="_blank">🏆 2024 Indie Games Accelerator cohort</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://appmagic.rocks/google-play/rabit/com.blu.rabito" target="_blank">
+        <img src="assets/products/rabit.webp" width="100%" alt="Rabit — Gamified Habit Tracker" />
+      </a>
+      <h3>Rabit — Gamified Habit Tracker</h3>
+      <ul>
+        <li><strong>5M+ downloads</strong></li>
+        <li>Cloud sync, notifications, analytics</li>
+        <li>Full Firebase integration</li>
+      </ul>
+      <p>
+        <a href="https://appmagic.rocks/google-play/rabit/com.blu.rabito" target="_blank">AppMagic</a> ·
+        <a href="https://blog.google/products-and-platforms/platforms/google-play/google-plays-best-of-2021/" target="_blank">🏆 Google Play Best of 2021 Nominee</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://appmagic.rocks/iphone/capy-self-care-pet/6739744609" target="_blank">
+        <img src="assets/products/capy.webp" width="100%" alt="Capy: Self-Care Pet" />
+      </a>
+      <h3>Capy: Self-Care Pet — Virtual Pet App</h3>
+      <ul>
+        <li>Flutter</li>
+      </ul>
+      <p>
+        <a href="https://appmagic.rocks/iphone/capy-self-care-pet/6739744609" target="_blank">AppMagic</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://appmagic.rocks/ipad/cups/1541421297" target="_blank">
+        <img src="assets/products/cups.webp" width="100%" alt="Cups — Casual Puzzle Game" />
+      </a>
+      <h3>Cups — Casual Puzzle Game</h3>
+      <ul>
+        <li><strong>4.5M+ downloads</strong></li>
+        <li>Strong traction in US market</li>
+        <li>Full ads &amp; monetization system</li>
+        <li>Scalable ranking systems</li>
+      </ul>
+      <p>
+        <a href="https://appmagic.rocks/ipad/cups/1541421297" target="_blank">AppMagic</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <img src="assets/line.svg" width="100%" height="1px"/>
 
